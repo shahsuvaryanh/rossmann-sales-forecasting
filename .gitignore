@@ -1,0 +1,7 @@
+/data/
+*.docx
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
